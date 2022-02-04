@@ -14,6 +14,8 @@ Right now we have such test sets:
 * def - return
 * django tests
 * cpython tests (189100 non-blank lines)
+* assigning link to the object
+* loop with assigning together with break
 
 
 Tests description:
