@@ -12,7 +12,7 @@ Right now we have such test sets:
 * assignment
 * while
 * def - return
-* arithmetic operations
+* django tests
 * cpython tests
 
 
@@ -23,3 +23,4 @@ Tests description:
 4. def tests - support testing of def with return availability. A testing `def` return `True/False`.
 5. arithmetic operations tests - **NO AVAILABLE TESTS**
 6. cpython tests - support cloning remote repository from `/cpython.git`. The main problem of original cpython test is that in some tests exceptions can throw message which will be compared with constant string. In case of non equal message the test will fail. Also sometimes the error message can contain part of documentation, which thrown an exception, and in such case origin code line can not be parsed by our parser. That is why in this directory we have tests set which were fixed for better exception messages checking for preventing failures. 
+7. django code parsing
