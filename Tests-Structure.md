@@ -13,7 +13,7 @@ Right now we have such test sets:
 * while
 * def - return
 * django tests
-* cpython tests
+* cpython tests (189100 non-blank lines)
 
 
 Tests description:
