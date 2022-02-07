@@ -8,7 +8,7 @@ Right now all tests are placed in this [file](https://github.com/polystat/py2eo/
 * integration with Polystat <---- need more info about this stage
 
 Right now we have such test sets:
-* if 
+* if - else
 * assignment
 * while
 * def - return
