@@ -20,6 +20,7 @@ Right now we have such test sets:
 * [django tests](https://github.com/django/django)
 * assigning link to the object
 * loop with assigning together with break
+* inheritance
 
 
 Tests description:
