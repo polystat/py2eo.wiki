@@ -1,8 +1,11 @@
-Right now all tests are placed in this [file](https://github.com/polystat/py2eo/blob/master/src/test/scala/org/polystat/py2eo/Tests.scala). All testing process can be divided on such stages:
+Right now all tests are placed in this [folder](https://github.com/polystat/py2eo/tree/master/src/test/resources/org/polystat/py2eo). All testing process can be divided on such stages:
 * processing input python code
 * simplifying it with AST usage
 * checking result code in system python interpreter 
 * translating to the EO language
+
+Then all tests except CPython and DJango will move through these stages:
+
 * translating from EO to the JAVA via maven plugin <---- link is required as I think
 * getting output from the plugin with java running results
 * integration with Polystat <---- need more info about this stage
@@ -13,7 +16,8 @@ Right now we have such test sets:
 * while
 * def - return
 * django tests
-* cpython tests (189100 non-blank lines)
+* [cpython tests](https://github.com/python/cpython) (189100 non-blank lines)
+* [django tests](https://github.com/django/django)
 * assigning link to the object
 * loop with assigning together with break
 
