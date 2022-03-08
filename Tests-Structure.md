@@ -1,3 +1,32 @@
+Constructs are listed according to [the reference manual for python 3.8.1](https://docs.python.org/3.8/reference)
+
+| Construct | Test(s) |
+| -- | -- |
+| [7.1 Expression statements](https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements) |  not yet tested |
+| [7.2 Assign](https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements) | [target list](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list), [other features](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign)  | 
+| [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | not yet tested |
+| [7.2.2 Annotated](https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements) | not yet tested |
+| [7.3 Assert](https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement) | not yet tested |
+| [7.4 Pass](https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement) | no need to test |
+| [7.5 del](https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement) | NOT SUPPORTED |
+| [7.6 return](https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement) | not yet tested |
+| [7.7 yield](https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement) | NOT SUPPORTED |
+| [7.8 raise](https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement) | [exception tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) |
+| [7.9 break](https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement), [7.10 continue](https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml) |
+| [7.11 import](https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement) | not yet tested |
+| [7.12 global](https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement) | NOT SUPPORTED |
+| [7.13 nonlocal](https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement) | [test](https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement) | 
+| [8.1 if](https://docs.python.org/3/reference/compound_stmts.html#the-if-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/if) |
+| [8.2 while](https://docs.python.org/3/reference/compound_stmts.html#the-while-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while) |
+| [8.3 for](https://docs.python.org/3/reference/compound_stmts.html#the-for-statement) | [tests](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/for/for_test1.yaml) |
+| [8.4 try](https://docs.python.org/3/reference/compound_stmts.html#the-try-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) |
+| [8.5 with](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | [tests](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | 
+| [8.6 function def](https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions) | partially used in every test. Decorators, annotations, named, default parameters are not yet tested |
+| [8.7 class def](https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class) |
+| [8.8 coroutines](https://docs.python.org/3.8/reference/compound_stmts.html#coroutines) | NOT SUPPORTED |
+
+
+
 Right now all tests are placed in this [folder](https://github.com/polystat/py2eo/tree/master/src/test/resources/org/polystat/py2eo). All testing process can be divided on such stages:
 * processing input python code
 * simplifying it with AST usage
