@@ -17,7 +17,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 | [6.14 lambdas](https://docs.python.org/3.8/reference/expressions.html#lambda) | [test](https://docs.python.org/3.8/reference/expressions.html#lambda) | 
 | [7.1 Expression statements](https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements) |  not yet tested |
 | [7.2 Assign](https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements) | [target list](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list), [other features](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign)  | 
-| [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | not yet tested |
+| [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml) |
 | [7.2.2 Annotated](https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements) | not yet tested |
 | [7.3 Assert](https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement) | not yet tested |
 | [7.4 Pass](https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement) | no need to test |
