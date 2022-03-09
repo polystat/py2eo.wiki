@@ -2,6 +2,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 
 | Construct | Test(s) |
 | -- | -- |
+| [6.1 arithmetic conversion](https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions) | not yet tested |
+| [6.2.5 list display](https://docs.python.org/3.8/reference/expressions.html#list-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-display.yaml) |
+| [6.2.6 set display](https://docs.python.org/3.8/reference/expressions.html#set-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/set-display.yaml) | 
+| [6.2.7 dictionary display](https://docs.python.org/3.8/reference/expressions.html#dictionary-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/dict-display.yaml) |
+| [6.2.8 generator expressions](https://docs.python.org/3.8/reference/expressions.html#generator-expressions) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-generator-display.yaml) |
+| [6.2.9 yield](https://docs.python.org/3.8/reference/expressions.html#yield-expressions) | NOT SUPPORTED |
 | [7.1 Expression statements](https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements) |  not yet tested |
 | [7.2 Assign](https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements) | [target list](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list), [other features](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign)  | 
 | [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | not yet tested |
