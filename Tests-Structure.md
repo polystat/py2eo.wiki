@@ -5,7 +5,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 | [6.1 arithmetic conversion](https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions) | not yet tested | int - float, int - string, string - float, float- string, float - int
 | 6.2.1-6.2.3 | no need to test | 
 | [6.2.4 displays](https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries) | checked by tests for 6.2.5-6.2.7 | 
-| [6.2.5 list display](https://docs.python.org/3.8/reference/expressions.html#list-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-display.yaml) | list_display ::=  "[" [starred_list &#124; comprehension] "]" |
+| [6.2.5 list display](https://docs.python.org/3.8/reference/expressions.html#list-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-display.yaml) |  list_display ::=  "[" [starred_list &#124; comprehension] "]" |
 | [6.2.6 set display](https://docs.python.org/3.8/reference/expressions.html#set-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/set-display.yaml) | set_display ::=  "{" (starred_list &#124; comprehension) "}" |
 | [6.2.7 dictionary display](https://docs.python.org/3.8/reference/expressions.html#dictionary-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/dict-display.yaml) | dict_display       ::=  "{" [key_datum_list  &#124; dict_comprehension] "}" |
 | [6.2.8 generator expressions](https://docs.python.org/3.8/reference/expressions.html#generator-expressions) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-generator-display.yaml) | generator_expression ::=  "(" expression comp_for ")" |
@@ -19,9 +19,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 | [7.2 Assign](https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements) | [target list](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list), [other features](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign)  | 
 | [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml) |
 | [7.2.2 Annotated](https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements) | not yet tested |
-| [7.3 Assert](https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement) | not yet tested | assert |
+| [7.3 Assert](https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement) | not yet tested | assert => `assert_stmt ::=  "assert" expression ["," expression]`|
 | [7.4 Pass](https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement) | no need to test | pass |
-| [7.5 del](https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement) | NOT SUPPORTED |
+| [7.5 del](https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement) | NOT SUPPORTED | del_stmt ::=  "del" target_list |
 | [7.6 return](https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement) | not yet tested | return |
 | [7.7 yield](https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement) | NOT SUPPORTED |
 | [7.8 raise](https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement) | [exception tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) |
