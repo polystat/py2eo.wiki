@@ -9,18 +9,18 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 | [6.2.6 set display](https://docs.python.org/3.8/reference/expressions.html#set-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/set-display.yaml) | 
 | [6.2.7 dictionary display](https://docs.python.org/3.8/reference/expressions.html#dictionary-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/dict-display.yaml) |
 | [6.2.8 generator expressions](https://docs.python.org/3.8/reference/expressions.html#generator-expressions) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-generator-display.yaml) |
-| [6.2.9 yield](https://docs.python.org/3.8/reference/expressions.html#yield-expressions) | NOT SUPPORTED |
+| [6.2.9 yield](https://docs.python.org/3.8/reference/expressions.html#yield-expressions) | NOT SUPPORTED | yield  | 
 | [6.3.1 attribute reference](https://docs.python.org/3.8/reference/expressions.html#attribute-references) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/multiple-inheritance.yaml) |
-| [6.4 await](https://docs.python.org/3.8/reference/expressions.html#await-expression) | NOT SUPPORTED |
+| [6.4 await](https://docs.python.org/3.8/reference/expressions.html#await-expression) | NOT SUPPORTED | await |
 | [6.10 complex comparison](https://docs.python.org/3.8/reference/expressions.html#comparisons) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/comparison/comparison-1.yaml) |
 | 6.5-6.9, 6.11 arithmetics | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetics/arithmetics-integer.yaml) | 
-| [6.14 lambdas](https://docs.python.org/3.8/reference/expressions.html#lambda) | [test](https://docs.python.org/3.8/reference/expressions.html#lambda) | 
+| [6.14 lambdas](https://docs.python.org/3.8/reference/expressions.html#lambda) | [test](https://docs.python.org/3.8/reference/expressions.html#lambda) | lambda | 
 | [7.1 Expression statements](https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements) |  not yet tested |
 | [7.2 Assign](https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements) | [target list](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list), [other features](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign)  | 
 | [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml) |
 | [7.2.2 Annotated](https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements) | not yet tested |
 | [7.3 Assert](https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement) | not yet tested | assert |
-| [7.4 Pass](https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement) | no need to test | 
+| [7.4 Pass](https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement) | no need to test | pass |
 | [7.5 del](https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement) | NOT SUPPORTED |
 | [7.6 return](https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement) | not yet tested | return |
 | [7.7 yield](https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement) | NOT SUPPORTED |
