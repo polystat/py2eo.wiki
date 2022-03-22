@@ -2,7 +2,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 
 | Construct | Test(s) | Construction(s)
 | -- | -- | -- |
-| [6.1 arithmetic conversion](https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions) | not yet tested | 
+| [6.1 arithmetic conversion](https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions) | not yet tested | int - float, int - string, string - float, float- string, float - int
 | 6.2.1-6.2.3 | no need to test | 
 | [6.2.4 displays](https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries) | checked by tests for 6.2.5-6.2.7 | 
 | [6.2.5 list display](https://docs.python.org/3.8/reference/expressions.html#list-displays) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-display.yaml) |
