@@ -1,6 +1,6 @@
 Constructs are listed according to [the reference manual for python 3.8.1](https://docs.python.org/3.8/reference)
 
-| Construct | Test(s) | Construction(s)
+| Construct | Test(s) | Construction(s)/Test cases
 | -- | -- | -- |
 | [6.1 arithmetic conversion](https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions) | not yet tested | int - float, int - string, string - float, float- string, float - int
 | 6.2.1-6.2.3 | no need to test | 
