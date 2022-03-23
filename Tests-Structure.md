@@ -35,7 +35,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 | [8.4 try](https://docs.python.org/3/reference/compound_stmts.html#the-try-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) |
 | [8.5 with](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | [tests](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | 
 | [8.6 function def](https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions) | partially used in every test. Decorators, annotations, named, default parameters are not yet tested | named/default params, decorator
-| [8.7 class def](https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions) | [tests] (https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class) | class, basic inheritance |
+| [8.7 class def](https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class) | class, basic inheritance |
 | [8.8 coroutines](https://docs.python.org/3.8/reference/compound_stmts.html#coroutines) | NOT SUPPORTED |
 
 
