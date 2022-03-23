@@ -17,26 +17,26 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 | [6.14 lambdas](https://docs.python.org/3.8/reference/expressions.html#lambda) | [test](https://docs.python.org/3.8/reference/expressions.html#lambda) | lambda | 
 | [7.1 Expression statements](https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements) |  not yet tested | expression_stmt ::=  starred_expression |
 | [7.2 Assign](https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements) | [target list](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list), [other features](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign)  | a = value, a = b = c = value, a += value, a -= value
-| [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml) |
+| [7.2.1 Augmented](https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml) | <code> +=, -=. *=, //=, <<=, %=, |=, &=, >>=, **=, ^= </code>|
 | [7.2.2 Annotated](https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements) | not yet tested | annotated_assignment_stmt ::=  augtarget ":" expression ["=" (starred_expression &#124; yield_expression)]|
 | [7.3 Assert](https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement) | not yet tested | assert => `assert_stmt ::=  "assert" expression ["," expression]`|
 | [7.4 Pass](https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement) | no need to test | pass |
-| [7.5 del](https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement) | NOT SUPPORTED | del_stmt ::=  "del" target_list |
+| [7.5 del](https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement) | NOT SUPPORTED | `del_stmt ::=  "del" target_list` |
 | [7.6 return](https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement) | not yet tested | return of basic data types |
-| [7.7 yield](https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement) | NOT SUPPORTED |
+| [7.7 yield](https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement) | NOT SUPPORTED | `yield_stmt ::=  yield_expression` |
 | [7.8 raise](https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement) | [exception tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) | raise, except |
-| [7.9 break](https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement), [7.10 continue](https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml) | * |
-| [7.11 import](https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement) | not yet tested | import, from, as |
-| [7.12 global](https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement) | NOT SUPPORTED | global_stmt ::=  "global" identifier ("," identifier)* |
-| [7.13 nonlocal](https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement) | [test](https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement) | 
-| [8.1 if](https://docs.python.org/3/reference/compound_stmts.html#the-if-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/if) |
-| [8.2 while](https://docs.python.org/3/reference/compound_stmts.html#the-while-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while) |
-| [8.3 for](https://docs.python.org/3/reference/compound_stmts.html#the-for-statement) | [tests](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/for/for_test1.yaml) |
-| [8.4 try](https://docs.python.org/3/reference/compound_stmts.html#the-try-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) |
-| [8.5 with](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | [tests](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | 
+| [7.9 break](https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement), [7.10 continue](https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement) | [test](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml) | break, continue |
+| [7.11 import](https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement) | not yet tested | `import, from, as` |
+| [7.12 global](https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement) | NOT SUPPORTED | `global_stmt ::=  "global" identifier ("," identifier)*` |
+| [7.13 nonlocal](https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement) | [test](https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement) | `nonlocal_stmt ::=  "nonlocal" identifier ("," identifier)*` |
+| [8.1 if](https://docs.python.org/3/reference/compound_stmts.html#the-if-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/if) | if/else |
+| [8.2 while](https://docs.python.org/3/reference/compound_stmts.html#the-while-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while) | while 
+| [8.3 for](https://docs.python.org/3/reference/compound_stmts.html#the-for-statement) | [tests](https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/for/for_test1.yaml) | `for i in range(1, 5): sum += i` |
+| [8.4 try](https://docs.python.org/3/reference/compound_stmts.html#the-try-statement) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions) | `try` |
+| [8.5 with](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | [tests](https://docs.python.org/3/reference/compound_stmts.html#the-with-statement) | with_stmt ::=  "with" ( "(" with_stmt_contents ","? ")" &#124; with_stmt_contents ) ":" suite | 
 | [8.6 function def](https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions) | partially used in every test. Decorators, annotations, named, default parameters are not yet tested | named/default params, decorator
 | [8.7 class def](https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions) | [tests](https://github.com/polystat/py2eo/tree/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class) | class, basic inheritance |
-| [8.8 coroutines](https://docs.python.org/3.8/reference/compound_stmts.html#coroutines) | NOT SUPPORTED |
+| [8.8 coroutines](https://docs.python.org/3.8/reference/compound_stmts.html#coroutines) | NOT SUPPORTED | `async_funcdef ::=  [decorators] "async" "def" funcname "(" [parameter_list] ")" ["->" expression] ":" suite` |
 
 
 
