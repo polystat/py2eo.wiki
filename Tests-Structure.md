@@ -1,6 +1,24 @@
 
 Constructs are listed according to [the reference manual for python 3.8.1](https://docs.python.org/3.8/reference)
 
+
+<table>
+  <tr>
+    <th>Construct </th>
+    <th>Construction(s)/Test cases</th>
+  </tr>
+  <tr>
+    <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1 arithmetic conversion</a></td>
+    <td><code>int + float int - float </br> int * float </br> int / float </br> int * float - int</br> int + complex </br> int - complex </br> int * complex int / complex int ** complex float + complex  float - complex  float * complex  float / complex  complex**float</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4 displays</a></td>
+    <td>-</td>
+  </tr>
+
+</table>
+
+
 | Construct | Test(s) | Construction(s)/Test cases
 | -- | -- | -- |
 | [6.1 arithmetic conversion](https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions) | not yet tested | int + float </br> int - float </br> int * float </br> int / float </br> int * float - int</br> int + complex </br> int - complex </br> int * complex </br> int / complex </br> int ** complex </br> float + complex </br> float - complex </br> float * complex </br> float / complex </br> complex**float |
