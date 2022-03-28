@@ -11,7 +11,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1 arithmetic conversion</a></td>
     <td>
 <ol>
-  <li>int + float</li>
+  <li><a href="">int + float</li>
   <li>int - float</li>
   <li>int * float</li>
   <li>int / float</li>
