@@ -57,7 +57,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4
                 displays</a></td>
-        <td>-</td>
+        <td>checked by tests for 6.2.5-6.2.7</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#list-displays">6.2.5 list display</a></td>
