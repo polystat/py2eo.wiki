@@ -169,7 +169,13 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11 import</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-1.yaml">import own python module </a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-2.yaml">import math python module </a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-3.yaml">from math import pi</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-4.yaml">from math import *</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-5.yaml">import math python module and check its name</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement">7.12 global</a></td>
@@ -225,7 +231,6 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
              set_var.add(variable)<br>  set_var.update(variable)<br> 
              set_var.discard(variable) <br>  set_var.remove(variable) <br>  set_var1</code></td>
     </tr>
-
 </table>
 
 | Construct | Test(s) | Construction(s)/Test cases
