@@ -140,7 +140,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement">7.3 Assert</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-1.yaml">assert in def call with condition</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-2.yaml">assert in def call with list action</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-3.yaml">conditional assert</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-4.yaml">assert with message</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement">7.4 Pass</a></td>
@@ -152,7 +157,11 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement">7.6 return</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-1.yaml">return bool 1</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-3.yaml">return bool 2</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-2.yaml">return int</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement">7.7 yield</a></td>
@@ -160,12 +169,17 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement">7.8 raise</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-0.yaml">try-catch raise</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-1.yaml">try-catch raise_2</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement">7.9 break</a> <br>
             <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 continue</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue with while loop</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11 import</a></td>
@@ -215,11 +229,22 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions">8.6 function def</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/function-def/def-3.yaml">simple decorator</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/function-def/def-4.yaml">one function call from another</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/function-def/def-5.yaml">def in def</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/function-def/def-1.yaml">def in def</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions">8.7 class def</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/inheritance-test.yaml">inheritance-test</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/multiple-inheritance.yaml">multiple-inheritance</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/simplest-class.yaml">simple-class</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/simplest-derived-class.yaml">simplest-derived-class</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/virtual-method-call.yaml">virtual-method-call</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#coroutines">8.8 coroutines</a></td>
@@ -231,6 +256,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
              set_var.add(variable)<br>  set_var.update(variable)<br> 
              set_var.discard(variable) <br>  set_var.remove(variable) <br>  set_var1</code></td>
     </tr>
+
 </table>
 
 | Construct | Test(s) | Construction(s)/Test cases
