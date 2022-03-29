@@ -101,7 +101,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10 complex comparison</a></td>
-        <td><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/comparison/comparison-1.yaml"><code>var1 >= var2 var1 <= var2 var1 == var2 var1 < var2 var1 > var2 var1 < var2 var1 != var2 var1 < var2 > var3</code></a></td>
+        <td><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/comparison/comparison-1.yaml"><code>var1 &#62;= var2  <br> var1 &#60;= var2  <br> var1 == var2  <br> var1 &#60; var2   <br> var1 &#62; var2  <br> var1 &#60; var2  <br> var1 != var2  <br> var1 &#62; var2 > var3</code></a></td>
     </tr>
     <tr>
         <td>6.5-6.9, 6.11 arithmetics</td>
@@ -133,14 +133,16 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements">7.2.1 Augmented</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml">+=, -=, *=, //=, <<=, %=, |=, &=,
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml">+=, -=, *=, //=, <<=, %=, &#124;=, &=,
 >>=,**=, ^=</a></code><br>
         </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements">7.2.2 Annotated</a></td>
         <td>
-            -
+        <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-3.yaml">annotated list items</a></code><br>
+        <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-1.yaml">annotated class field</a></code><br>
+        <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-2.yaml">annotated dictionary field</a></code><br>
         </td>
     </tr>
     <tr>
@@ -218,8 +220,8 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td>
         <code>while test_expression: Body of while</code>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue</a></code><br>
-        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial-with-break.yaml">trivial-with-break</a><code><br>
-        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial.yaml">trivial</a><code><br>
+        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial-with-break.yaml">trivial-with-break</a></code><br>
+        <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial.yaml"><code>trivial</code></a><br>
         </td>
     </tr>
     <tr>
@@ -274,6 +276,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
 
 </table>
+
 
 | Construct | Test(s) | Construction(s)/Test cases
 | -- | -- | -- |
