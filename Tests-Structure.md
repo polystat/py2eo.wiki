@@ -83,8 +83,8 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8 generator expressions</a></td>
-        <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml"></a>next((action for i in list_var))</code> <br>
-        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml"></a>(action for i in list_var).__next__</code>
+        <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml">next((action for i in list_var))</a></code> <br>
+        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml">(action for i in list_var).__next__</a></code>
         </td>
     </tr>
     <tr>
