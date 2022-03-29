@@ -89,7 +89,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#yield-expressions">6.2.9 yield</a></td>
-        <td>-</td>
+        <td>NOT SUPPORTED</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#attribute-references">6.3.1 attribute reference</a></td>
@@ -97,7 +97,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#await-expression">6.4 await</a></td>
-        <td>-</td>
+        <td>NOT SUPPORTED</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10 complex comparison</a></td>
@@ -111,9 +111,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td>
         <a href="https://docs.python.org/3.8/reference/expressions.html#lambda">6.14 lambdas</a></td>
         <td>
-            <code></code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda1.yaml">f = lambda x: some_X_action <br> f(5) == 50</a></code><br>
-            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda2.yaml">list_var2 = list(filter(lambda x: (condition) , list_var1))</a></code><br> 
-            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda3.yaml">list_var2 = list(map(lambda x: action, list_var1))</a></code><br>  
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda1.yaml">f = lambda x: some_X_action <br> f(5) == 50</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda2.yaml">list_var2 = list(filter(lambda x: (condition) , list_var1))</a></code><br> 
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda3.yaml">list_var2 = list(map(lambda x: action, list_var1))</a></code><br>  
         </td>
     </tr>
     <tr>
@@ -132,11 +132,16 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements">7.2.1 Augmented</a></td>
-        <td>-</td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml">+=, -=, *=, //=, <<=, %=, |=, &=, 
+                >>=, **=, ^=</a></code><br>
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements">7.2.2 Annotated</a></td>
-        <td>-</td>
+        <td>
+            -
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement">7.3 Assert</a></td>
@@ -149,11 +154,11 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement">7.4 Pass</a></td>
-        <td>-</td>
+        <td>NOT NEED TO TEST</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement">7.5 del</a></td>
-        <td>-</td>
+        <td>NOT SUPPORTED</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement">7.6 return</a></td>
@@ -193,7 +198,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement">7.12 global</a></td>
-        <td>-</td>
+        <td>NOT SUPPORTED</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement">7.13 nonlocal</a></td>
@@ -248,7 +253,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#coroutines">8.8 coroutines</a></td>
-        <td>-</td>
+        <td>NOT SUPPORTED</td>
     </tr>
     <tr>
         <td>standard library</td>
