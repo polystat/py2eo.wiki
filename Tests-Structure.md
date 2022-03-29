@@ -65,9 +65,138 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#set-displays">6.2.6 set display</a></td>
+        <td><code>set_display ::= "{" (starred_list | comprehension) "}"</code> <br>
+        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/set-display.yaml">{i: i * i for i in some_range}</a> </code><br>
+        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/set/set-2.yaml">{float, str, list}</a></code><br>
+        </td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#dictionary-displays">6.2.7 dictionary display</a></td>
         <td>-</td>
     </tr>
-
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8 generator expressions</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#yield-expressions">6.2.9 yield</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#attribute-references">6.3.1 attribute reference</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#await-expression">6.4 await</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10 complex comparison</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>6.5-6.9, 6.11 arithmetics</td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#lambda">6.14 lambdas</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements">7.1 Expression statements</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements">7.2 Assign</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements">7.2.1 Augmented</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements">7.2.2 Annotated</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement">7.3 Assert</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement">7.4 Pass</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement">7.5 del</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement">7.6 return</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement">7.7 yield</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement">7.8 raise</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement">7.9 break</a> <br>
+            <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 continue</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11 import</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement">7.12 global</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement">7.13 nonlocal</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-if-statement">8.1 if</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-while-statement">8.2 while</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 for</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement">8.4 try</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-with-statement">8.5 with</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions">8.6 function def</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions">8.7 class def</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#coroutines">8.8 coroutines</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td>standard library</td>
+        <td><code>	set = {int, int} <br> {int, str, (float,str)} <br>  set([int1, int2, int3]) <br> 
+             set_var.add(variable)<br>  set_var.update(variable)<br> 
+             set_var.discard(variable) <br>  set_var.remove(variable) <br>  set_var1</code></td>
+    </tr>
 </table>
 
 | Construct | Test(s) | Construction(s)/Test cases
