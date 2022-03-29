@@ -3,48 +3,72 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 
 
 <table>
-  <tr>
-    <th>Construct </th>
-    <th>Construction(s)/Test cases</th>
-  </tr>
-  <tr>
-    <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1 arithmetic conversion</a></td>
-    <td>
-<ol>
-  <li><a href="">int + float</li>
-  <li>int - float</li>
-  <li>int * float</li>
-  <li>int / float</li>
-  <li>int * float - int</li>
-  <li>int + complex</li>
-  <li>int - complex</li>
-  <li>int * complex</li>
-  <li>int / complex</li>
-  <li>int ** complex</li>
-  <li>float + complex</li>
-  <li>float * complex</li>
-  <li>float / complex</li>
-  <li>float - complex</li>
-  <li>complex**float</li>
-</ol>
-</td>
-  </tr>
-  <tr>
-    <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4 displays</a></td>
-    <td>-</td>
-  </tr>
+    <tr>
+        <th>Construct </th>
+        <th>Construction(s)/Test cases</th>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1 arithmetic
+                conversion</a></td>
+        <td>
+            <ol>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-1.yaml">int
+                        + float</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-2.yaml">int
+                        - float</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-3.yaml">int
+                        * float</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-4.yaml">int
+                        / float</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-5.yaml">int
+                        * float - int</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-16.yaml">int
+                        + complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-6.yaml">int
+                        - complex</li>
+                <li><a href="">int * complex</li>
+                <li><a href="">int / complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-20.yaml">int
+                        ** complex</li>
+                <li><a href="">float + complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-11.yaml">float
+                        * complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-12.yaml">float
+                        / complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-8.yaml">float
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-13.yaml">float
+                        ** complex</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4
+                displays</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#list-displays">6.2.5 list display</a></td>
+        <td>-</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#set-displays">6.2.6 set display</a></td>
+        <td>-</td>
+    </tr>
 
-  <tr>
-    <td><a href="https://docs.python.org/3.8/reference/expressions.html#list-displays">6.2.5 list display</a></td>
-    <td>-</td>
-  </tr>
-
-  <tr>
-    <td><a href="https://docs.python.org/3.8/reference/expressions.html#set-displays">6.2.6 set display</a></td>
-    <td>-</td>
-  </tr>
 </table>
-
 
 | Construct | Test(s) | Construction(s)/Test cases
 | -- | -- | -- |
