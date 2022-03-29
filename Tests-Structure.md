@@ -211,6 +211,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement">7.13 nonlocal</a></td>
         <td><code>nonlocal_stmt ::= "nonlocal" identifier ("," identifier)*</code><br>
+        <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/nonlocal/nonlocal.yaml">nonlocal</a>
         </td>
     </tr>
     <tr>
