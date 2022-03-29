@@ -170,7 +170,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement">7.7 yield</a></td>
-        <td>-</td>
+        <td>NOT SUPPORTED</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement">7.8 raise</a></td>
