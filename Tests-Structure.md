@@ -108,6 +108,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetics/arithmetics-integer.yaml"> var1 ** var2 <br> var1 - var2 <br> var1 * var2 <br> var1 // var2 <br> var1 % var2 <br> var1 + var2 <br> var1 << var2 <br> var1 >> var2 <br>var1 & var2 &#124; var1 ^ var2 <br>int(str) + float <br>str(float) + float * str(int)</a></code></td>
     </tr>
     <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#conditional-expressions">6.13 Conditional expressions</a></td>
+        <td>
+            -
+        </td>
+    </tr>
+    <tr>
         <td>
         <a href="https://docs.python.org/3.8/reference/expressions.html#lambda">6.14 lambdas</a></td>
         <td>
