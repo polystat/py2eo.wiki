@@ -83,7 +83,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8 generator expressions</a></td>
-        <td>-</td>
+        <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml"></a>next((action for i in list_var))</code> <br>
+        <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml"></a>(action for i in list_var).__next__</code>            
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#yield-expressions">6.2.9 yield</a></td>
@@ -91,7 +93,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#attribute-references">6.3.1 attribute reference</a></td>
-        <td>-</td>
+        <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/multiple-inheritance.yaml">class_obj_attribute_ref</a></code></td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#await-expression">6.4 await</a></td>
@@ -99,15 +101,20 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10 complex comparison</a></td>
-        <td>-</td>
+        <td><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/comparison/comparison-1.yaml"><code>var1 >= var2 var1 <= var2 var1 == var2 var1 < var2 var1 > var2 var1 < var2 var1 != var2 var1 < var2 > var3</code></a></td>
     </tr>
     <tr>
         <td>6.5-6.9, 6.11 arithmetics</td>
-        <td>-</td>
+        <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetics/arithmetics-integer.yaml"> var1 ** var2 <br> var1 - var2 <br> var1 * var2 <br> var1 // var2 <br> var1 % var2 <br> var1 + var2 <br> var1 << var2 <br> var1 >> var2 <br>var1 & var2 &#124; var1 ^ var2 <br>int(str) + float <br>str(float) + float * str(int)</a></code></td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3.8/reference/expressions.html#lambda">6.14 lambdas</a></td>
-        <td>-</td>
+        <td>
+        <code><a href="https://docs.python.org/3.8/reference/expressions.html#lambda">6.14 lambdas</a></td>
+        <td>
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda1.yaml">f = lambda x: some_X_action <br> f(5) == 50</a></code><br>
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda2.yaml">list_var2 = list(filter(lambda x: (condition) , list_var1))</a></code><br> 
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda3.yaml">list_var2 = list(map(lambda x: action, list_var1))</a></code><br>  
+        </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements">7.1 Expression statements</a></td>
