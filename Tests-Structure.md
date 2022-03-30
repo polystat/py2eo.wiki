@@ -6,6 +6,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <tr>
         <th>Construct </th>
         <th>Construction(s)/Test cases</th>
+        <th>Passed</th>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1 arithmetic
@@ -53,6 +54,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         ** complex</li>
             </ol>
         </td>
+        <td></td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4
