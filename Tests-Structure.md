@@ -91,7 +91,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml">next((action for i in list_var))</a></code> <br>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml">(action for i in list_var).__next__</a></code>
         </td>
-        <td> 0 of 0</td>
+        <td> 0 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#yield-expressions">6.2.9 yield</a></td>
