@@ -280,6 +280,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/with/with-1.yaml">with some class as </a></code><br>
         </td>
+        <td> 0 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions">8.6 function def</a></td>
@@ -289,6 +290,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/function-def/def-5.yaml">def in def</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/function-def/def-1.yaml">def in def</a></code><br>
         </td>
+       <td> 2 of 4</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions">8.7 class def</a></td>
@@ -299,16 +301,20 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/simplest-derived-class.yaml">simplest-derived-class</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/virtual-method-call.yaml">virtual-method-call</a></code><br>
         </td>
+        <td> 3 of 5</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#coroutines">8.8 coroutines</a></td>
         <td>NOT SUPPORTED</td>
+        <td> - </td>
     </tr>
     <tr>
         <td>standard library</td>
         <td><code> set = {int, int} <br> {int, str, (float,str)} <br>  set([int1, int2, int3]) <br>
              set_var.add(variable)<br>  set_var.update(variable)<br>
-             set_var.discard(variable) <br>  set_var.remove(variable) <br>  set_var1</code></td>
+             set_var.discard(variable) <br>  set_var.remove(variable) <br>  set_var1</code>
+        </td>
+        <td> - </td>
     </tr>
 
 </table>
