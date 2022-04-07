@@ -76,7 +76,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/set/set-1.yaml">{int_var1, int_var2...int_varN}</a></code><br>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-4.yaml"> {str_key: str_val, int_key: some_class_obj_val}</a></code>
         </td>
-        <td> 0 of 0</td>
+        <td> 0 of 4</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#dictionary-displays">6.2.7 dictionary display</a></td>
@@ -84,7 +84,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-2.yaml">{key:val}.get(key)</a></code> <br>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-3.yaml">{key:val}.__class__ check</a></code>
         </td>
-        <td> 0 of 0</td>
+        <td> 0 of 3</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8 generator expressions</a></td>
