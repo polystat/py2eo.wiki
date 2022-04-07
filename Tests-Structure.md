@@ -54,7 +54,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         ** complex</li>
             </ol>
         </td>
-        <td></td>
+        <td> 0 of 15 </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4
@@ -66,6 +66,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><code>list_display ::=  "[" [starred_list | comprehension] "]"</code> <br>
         <code> <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-display.yaml">[some_action for i in some_range if condition]</a></code>
         </td>
+        <td> 0 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#set-displays">6.2.6 set display</a></td>
@@ -75,6 +76,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/set/set-1.yaml">{int_var1, int_var2...int_varN}</a></code><br>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-4.yaml"> {str_key: str_val, int_key: some_class_obj_val}</a></code>
         </td>
+        <td> 0 of 0</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#dictionary-displays">6.2.7 dictionary display</a></td>
@@ -82,32 +84,39 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-2.yaml">{key:val}.get(key)</a></code> <br>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-3.yaml">{key:val}.__class__ check</a></code>
         </td>
+        <td> 0 of 0</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8 generator expressions</a></td>
         <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml">next((action for i in list_var))</a></code> <br>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/generator-expression/gen-5.yaml">(action for i in list_var).__next__</a></code>
         </td>
+        <td> 0 of 0</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#yield-expressions">6.2.9 yield</a></td>
         <td>NOT SUPPORTED</td>
+        <td> - </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#attribute-references">6.3.1 attribute reference</a></td>
         <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/multiple-inheritance.yaml">class_obj_attribute_ref</a></code></td>
+        <td> 0 of 1 </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#await-expression">6.4 await</a></td>
         <td>NOT SUPPORTED</td>
+        <td> - </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10 complex comparison</a></td>
         <td><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/comparison/comparison-1.yaml"><code>var1 &#62;= var2  <br> var1 &#60;= var2  <br> var1 == var2  <br> var1 &#60; var2   <br> var1 &#62; var2  <br> var1 &#60; var2  <br> var1 != var2  <br> var1 &#62; var2 > var3</code></a></td>
+         <td> 0 of 1</td>
     </tr>
     <tr>
         <td>6.5-6.9, 6.11 arithmetics</td>
         <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetics/arithmetics-integer.yaml"> var1 ** var2 <br> var1 - var2 <br> var1 * var2 <br> var1 // var2 <br> var1 % var2 <br> var1 + var2 <br> var1 << var2 <br> var1 >> var2 <br>var1 & var2 &#124; var1 ^ var2 <br>int(str) + float <br>str(float) + float * str(int)</a></code></td>
+         <td> 0 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#conditional-expressions">6.13 Conditional expressions</a></td>
@@ -123,6 +132,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda2.yaml">list_var2 = list(filter(lambda x: (condition) , list_var1))</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda3.yaml">list_var2 = list(map(lambda x: action, list_var1))</a></code><br>  
         </td>
+        <td> 0 of 3</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements">7.1 Expression statements</a></td>
@@ -130,6 +140,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expression-statement/expression-statement-1.yaml">var:var_data_type=val if (cond) var = val_new1 else var = val_new2</a></code> <br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expression-statement/expression-statement-2.yaml">var_1 = val <br> var_2 = val <br> var_3 = var_1 + var_2</a></code>
         </td>
+        <td> 0 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements">7.2 Assign</a></td>
@@ -137,6 +148,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list/assigment-list-1.yaml"> var1 = var2 = var3 = val</a></code> <br>
             <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/assign-3.yaml"><code>var1 = val <br> var2 = val</code></a>
         </td>
+        <td> 1 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements">7.2.1 Augmented</a></td>
@@ -152,6 +164,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-1.yaml">annotated class field</a></code><br>
         <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-2.yaml">annotated dictionary field</a></code><br>
         </td>
+<td> 0 of 3</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement">7.3 Assert</a></td>
@@ -161,14 +174,17 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-3.yaml">conditional assert</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-4.yaml">assert with message</a></code><br>
         </td>
+        <td> 0 of 4</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement">7.4 Pass</a></td>
         <td>NOT NEED TO TEST</td>
+        <td> -</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement">7.5 del</a></td>
         <td>NOT SUPPORTED</td>
+        <td>-</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement">7.6 return</a></td>
@@ -177,10 +193,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-3.yaml">return bool 2</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-2.yaml">return int</a></code><br>
         </td>
+        <td> 1 of 3</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement">7.7 yield</a></td>
         <td>NOT SUPPORTED</td>
+        <td> -</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement">7.8 raise</a></td>
@@ -188,6 +206,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-0.yaml">try-catch raise</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-1.yaml">try-catch raise_2</a></code><br>
         </td>
+        <td> 2 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement">7.9 break</a> <br>
@@ -195,6 +214,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue with while loop</a></code><br>
         </td>
+        <td> 0 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11 import</a></td>
@@ -205,16 +225,19 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-4.yaml">from math import *</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/import/import-5.yaml">import math python module and check its name</a></code><br>
         </td>
+        <td> 0 of 5</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-global-statement">7.12 global</a></td>
         <td>NOT SUPPORTED</td>
+        <td> - </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-nonlocal-statement">7.13 nonlocal</a></td>
         <td><code>nonlocal_stmt ::= "nonlocal" identifier ("," identifier)*</code><br>
         <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/nonlocal/nonlocal.yaml">nonlocal</a>
         </td>
+        <td> 0 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-if-statement">8.1 if</a></td>
@@ -223,6 +246,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
          <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/if/if-10.yaml">if condition else action</a></code><br>
          <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/if/if-6.yaml">if (condition): action else: action</a></code><br>
         </td>
+        <td> 10 of 10</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-while-statement">8.2 while</a></td>
@@ -232,12 +256,14 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial-with-break.yaml">trivial-with-break</a></code><br>
         <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial.yaml"><code>trivial</code></a><br>
         </td>
+        <td> 5 of 7</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 for</a></td>
         <td>
         <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-1.yaml"> for i in range: sum += i</a></code><br>
         </td>
+       <td> 1 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement">8.4 try</a></td>
@@ -247,6 +273,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-else-2.yaml">try: some_statement except: handle -> else: handle_else</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-finally-3.yaml">exceptions-finally</a></code><br>
         </td>
+        <td> 0 of 5</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-with-statement">8.5 with</a></td>
