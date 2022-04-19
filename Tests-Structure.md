@@ -208,8 +208,16 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         </td>
         <td> 2 of 2</td>
     </tr>
+<tr>
+        <td>
+            <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement">7.9 break</a> <br>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue with while loop</a></code><br>
+        </td>
+        <td> 0 of 1</td>
+    </tr>
     <tr>
-        <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement">7.9 break</a> <br>
+        <td>
             <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 continue</a></td>
         <td>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue with while loop</a></code><br>
