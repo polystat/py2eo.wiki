@@ -5,13 +5,45 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 <table>
     <tr>
         <th>Construct </th>
-        <th>Construction(s)/Test cases</th>
+        <th colspan="3">Construction(s)/Test cases</th>
         <th>Passed</th>
     </tr>
+<tr>
+<td rowspan="6"></td>
+<td></td>
+<td></td>
+<td></td>
+<td rowspan="6"></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+</tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1 arithmetic
                 conversion</a></td>
-        <td>
+        <td colspan="3">
             <ol>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-1.yaml">int
@@ -59,7 +91,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4
                 displays</a></td>
-        <td>checked by tests for 6.2.5-6.2.7</td>
+        <td colspan="3">checked by tests for 6.2.5-6.2.7</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#list-displays">6.2.5 list display</a></td>
