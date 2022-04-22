@@ -339,21 +339,21 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 </tr>
 <tr>
 <td>While</td>
+<td>while_break1, while_break2</td>
 <td>test</td>
-<td>test</td>
-<td>test</td>
+<td>break-continue1, break-continue6</td>
 </tr>
 <tr>
 <td>For</td>
-<td>test</td>
+<td>for_break</td>
 <td>test</td>
 <td>test</td>
 </tr>
 <tr>
 <td>Nested For</td>
+<td>break-continue3, nested_for_break1, nested_for_break2</td>
 <td>test</td>
-<td>test</td>
-<td>test</td>
+<td>break-continue2, break-continue5</td>
 </tr>
 <tr>
 <td>Nested While</td>
@@ -369,7 +369,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 </tr>
 <tr>
 <td>For-Except</td>
-<td>test</td>
+<td>for_try_break2</td>
 <td>test</td>
 <td>test</td>
 </tr>
@@ -405,7 +405,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 </tr>
 <tr>
 <td>While-Except</td>
-<td>test</td>
+<td>while_try_break1</td>
 <td>test</td>
 <td>test</td>
 </tr>
