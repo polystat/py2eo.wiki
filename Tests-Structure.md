@@ -380,6 +380,16 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         </td>
         <td colspan="4"> - </td>
     </tr>
+     <tr>
+        <td colspan="4">Broken Code Transpiler Check</td>
+        <td colspan="4">
+      <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/broken_python.yaml">broken python syntax</a>
+ <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/cPlusPlus.yaml">C++</a>
+ <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/javaCode.yaml">Java</a>
+ <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/javaScript.yaml">Java</a>
+ <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/modern_python.yaml">Python 3.10</a>
+        <td colspan="4"> 4 of 4 </td>
+    </tr>
     <tr>
         <td colspan="4" rowspan="14"></td>
         <td></td>
