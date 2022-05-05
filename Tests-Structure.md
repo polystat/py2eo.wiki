@@ -334,11 +334,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/nested_while_break1.yaml">nested
                         while break 1</a></li></code>
-                <br>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/nested_while_break2.yaml">nested
                         while break 2</a></li></code>
-                <br>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue
                         with while continue loop 1</a></li>
@@ -347,25 +345,22 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         with while continue loop 2</a></li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_break_else.yaml">while_break_else</a>
-                </li> <br>
+                </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_try_except_else.yaml">while_try_except_else</a>
-                </li> <br>
+                </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/while_try_except_finally.yaml">while_try_except_finally</a>
-                </li><br>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_try_except_else.yaml">while_try_except_else</a>
-                </li><br>
+                </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_try_break.yaml">while_try_break</a>
-                </li><br>
+                </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_except.yaml">while_except</a>
-                </li><br>
+                </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_try_except_else.yaml">while_try_except_else</a>
-                </li><br>
+                </li>
             </ol>
         </td>
         <td colspan="4"> 5 of 7</td>
