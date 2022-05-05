@@ -254,7 +254,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td >
             <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-break-statement">7.9 break</a> <br>
         <td >
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue with while loop</a></code><br>
+            -
         </td>
         <td > 0 of 1</td>
     </tr>
@@ -263,7 +263,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 continue</a>
         </td>
         <td >
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue with while loop</a></code><br>
+            -
         </td>
         <td > 0 of 1</td>
     </tr>
@@ -311,17 +311,11 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code>while test_expression: Body of while</code>
             <ol>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue</a>
-                </li>
-                <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial-with-break.yaml">trivial-with-break</a>
                 </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial.yaml">trivial</a>
                 </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue
-                        with while break loop 1</a></li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_break1.yaml">break-continue
                         with while break loop 2</a></li>
@@ -341,9 +335,6 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/nested_while_break2.yaml">nested
                         while break 2</a></li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/break-continue.yaml">break-continue
-                        with while continue loop 1</a></li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/while_continue.yaml">break-continue
                         with while continue loop 2</a></li>
