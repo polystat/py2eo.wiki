@@ -374,7 +374,50 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td colspan="4"><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 for</a>
         </td>
         <td colspan="4">
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/for/for_test1.yaml"> for i in range: sum += i</a></code><br>
+            <ol>
+                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/for/for_test1.yaml">for
+                        i in range: sum += i</a>
+                </li>
+                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/nested_for_break1.yaml">nested_for_break_1</a>
+                </li>
+                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/nested_for_break2.yaml">nested_for_break_2</a>
+                </li>
+                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/nested_for_break3.yaml">nested_for_break_3</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_break_continue_nested.yaml">nested_for_continue</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_try_break.yaml">for_try_break</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_else_continue1.yaml">for_try_else_continue1</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_else_continue2.yaml">for_try_else_continue2</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_try_break_else_finally.yaml">for_try_break_else_finally</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_continue_else_finally.yaml">for_try_continue_else_finally</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_continue_else_finally.yaml">for_try_continue_else_finally</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_try_break_else_finally.yaml">for_try_break_else_finally</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_try_else_break.yaml">for_try_else_break</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_break_else.yaml">for_break_else</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_else_continue.yaml">for_else_continue</a>
+                </li>
+            </ol>
         </td>
         <td colspan="4"> 0 of 1</td>
     </tr>
@@ -442,13 +485,17 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/broken_python.yaml">broken
                         python syntax</a>
                 </li>
-                <li><a   href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/cPlusPlus.yaml">C++</a>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/cPlusPlus.yaml">C++</a>
                 </li>
-                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/javaCode.yaml">Java</a>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/javaCode.yaml">Java</a>
                 </li>
-                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/javaScript.yaml">javaScript</a>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/javaScript.yaml">javaScript</a>
                 </li>
-                <li><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/modern_python.yaml">Python
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/dummy_tests/modern_python.yaml">Python
                         3.10</a>
                 </li>
             </ol>
