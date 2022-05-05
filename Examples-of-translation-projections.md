@@ -1,6 +1,8 @@
 # 8.1 If-elif-else
+The If-elif-else rule has only one alternative:
+
 ![image](https://user-images.githubusercontent.com/5425660/166903431-4f423d1e-6517-4964-8339-e6605d31d875.png)
-## Python
+### Python
 ```
   def f(cond1, a, cond2, b, e):
     if cond1:
@@ -10,7 +12,7 @@
     else:
       return c
 ```
-## EO
+### EO
 ```
 [xcond1NotCopied xaNotCopied xcond2NotCopied xbNotCopied xeNotCopied] > apply
   [stackUp] > @
@@ -42,4 +44,18 @@
           TRUE
       123
 
+```
+
+### Tests
+https://github.com/polystat/py2eo/wiki/Tests-Structure#the-if-statement
+
+# 8.4 Try
+## try_2
+### Python
+```
+  def f(a, b):
+    try:
+      return a
+    finally:
+      return b
 ```
