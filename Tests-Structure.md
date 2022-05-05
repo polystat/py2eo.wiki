@@ -493,7 +493,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 0 of 14</td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement">8.4 try</a>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement" name="the-try-statement">8.4 try</a>
         </td>
         <td>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-1.yaml"> some_statement except ExceptionType: handling_exception except: general_exception</a></code><br>
