@@ -309,15 +309,48 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td> 0 of 1</td>
+        <td> 1 of 18</td>
     </tr>
     <tr>
         <td>
             <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 continue</a>
         </td>
         <td>
+            <ol>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_break1.yaml">break-continue
+                        with while break loop 2</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_break2.yaml">break-continue
+                        with while break loop 3</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/while_break3.yaml">break-continue
+                        with while break loop 4 </a></li>
+                <li>
+                    <a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/nested_while_continue.yaml">nested_while_continue</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/while_continue.yaml">break-continue
+                        with while continue loop 2</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_break_continue_nested.yaml">nested_for_continue</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_else_continue1.yaml">for_try_else_continue1</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_else_continue2.yaml">for_try_else_continue2</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_else_continue.yaml">for_else_continue</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_continue_else_finally.yaml">for_try_continue_else_finally</a>
+                </li>
+            </ol>
         </td>
-        <td> 0 of 1</td>
+        <td> 0 of 10</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11
@@ -404,7 +437,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td> 2 of 14</td>
+        <td> 2 of 13</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 For</a>
@@ -444,9 +477,6 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_break.yaml">for_break</a>
                 </li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_continue_else_finally.yaml">for_try_continue_else_finally</a>
-                </li>
-                <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/break/for_try_else_break.yaml">for_try_else_break</a>
                 </li>
                 <li><a
@@ -454,6 +484,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_else_continue.yaml">for_else_continue</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/continue/for_try_continue_else_finally.yaml">for_try_continue_else_finally</a>
                 </li>
             </ol>
         </td>
