@@ -380,7 +380,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 0 of 2</td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-if-statement">8.1 if</a>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-if-statement" name="the-if-statement">8.1 if</a>
         </td>
         <td><code>if some_condition: ... else: ...</code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/if/if-3.yaml">if (var_1 != var_2)</a></code><br>
