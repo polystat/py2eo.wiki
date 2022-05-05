@@ -1,4 +1,5 @@
 # 8.1 If-elif-else
+![image](https://user-images.githubusercontent.com/5425660/166903431-4f423d1e-6517-4964-8339-e6605d31d875.png)
 ## Python
 ```
   def f(cond1, a, cond2, b, e):
