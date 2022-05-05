@@ -86,5 +86,6 @@ https://github.com/polystat/py2eo/wiki/Tests-Structure#the-if-statement
           stackUp.forward (return (xb))
           (xcurrent-exception.xclass.xid.neq (raiseNothing.xclass.xid)).if (stackUp.forward xcurrent-exception) 0
         123
-
 ```
+### Tests
+https://github.com/polystat/py2eo/wiki/Tests-Structure#the-try-statement
