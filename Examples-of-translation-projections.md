@@ -51,6 +51,7 @@ https://github.com/polystat/py2eo/wiki/Tests-Structure#the-if-statement
 
 # 8.4 Try
 ## try_2
+![image](https://user-images.githubusercontent.com/5425660/166906535-171657ff-b0fd-4843-b668-39d7cf56ff79.png)
 ### Python
 ```
   def f(a, b):
