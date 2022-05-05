@@ -311,9 +311,6 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code>while test_expression: Body of while</code>
             <ol>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial-with-break.yaml">trivial-with-break</a>
-                </li>
-                <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/while/trivial.yaml">trivial</a>
                 </li>
                 <li><a
@@ -358,7 +355,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td > 5 of 7</td>
+        <td > 2 of 14</td>
     </tr>
     <tr>
         <td ><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 for</a>
@@ -407,7 +404,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td > 0 of 1</td>
+        <td > 0 of 14</td>
     </tr>
     <tr>
         <td ><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement">8.4 try</a>
