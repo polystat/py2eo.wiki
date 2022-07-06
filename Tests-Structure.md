@@ -184,13 +184,20 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 3 of 3</td>
     </tr>
     <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#boolean-operations">6.12 Assignment expressions</a></td>
+        <td>Not yet supported
+        </td>
+        <td>-</td>
+    </tr>
+    <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#conditional-expressions">6.13
                 Conditional expressions</a></td>
         <td>
-            -
+           <a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/conditional">The tests</a> 
         </td>
         <td>
-            -
+            1 of 2
         </td>
     </tr>
     <tr>
