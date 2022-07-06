@@ -170,7 +170,6 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 3 of 3</td>
     </tr>
     <tr>
-    <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10                comparisons</a></td>
         <td><a
                 href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/comparisons">the tests</a>
@@ -178,11 +177,11 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 2 of 7</td>
     </tr>
     <tr>
-        <td>6.5-6.9, 6.11 arithmetics</td>
-        <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetics/arithmetics-integer.yaml"> var1 ** var2 <br> var1 - var2 <br> var1 * var2 <br> var1 // var2 <br> var1 % var2 <br> var1 + var2 <br> var1 << var2 <br> var1 >> var2 <br>var1 & var2 &#124; var1 ^ var2 <br>int(str) + float <br>str(float) + float * str(int)</a></code>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#boolean-operations">6.11 Boolean operations</a></td>
+        <td><a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/boolean operators">and, or, not</a>
         </td>
-        <td> 0 of 1</td>
+        <td> 3 of 3</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#conditional-expressions">6.13
