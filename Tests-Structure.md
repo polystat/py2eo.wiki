@@ -163,6 +163,13 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 2 of 2</td>
     </tr>
     <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#binary-bitwise-operations">6.9 Binary bitwise operations</a></td>
+        <td><a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/bitwise-operators"> &, ^, | </a>
+        </td>
+        <td> 3 of 3</td>
+    </tr>
+    <tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10                comparisons</a></td>
         <td><a
