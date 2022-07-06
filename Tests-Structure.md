@@ -86,6 +86,8 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 display</a></td>
         <td><code>list_display ::=  "[" [starred_list | comprehension] "]"</code> <br>
             <code> <a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/list-displays">[some_action for i in some_range if condition]</a></code>
+            <br>
+            <a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/comprehension-expression"> another comprehension </a>
         </td>
         <td> 1 of 3</td>
     </tr>
