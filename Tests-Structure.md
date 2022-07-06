@@ -85,31 +85,26 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#list-displays">6.2.5 list
                 display</a></td>
         <td><code>list_display ::=  "[" [starred_list | comprehension] "]"</code> <br>
-            <code> <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/list-display.yaml">[some_action for i in some_range if condition]</a></code>
+            <code> <a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/list-displays">[some_action for i in some_range if condition]</a></code>
         </td>
-        <td> 0 of 2</td>
+        <td> 1 of 3</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#set-displays">6.2.6 set
                 display</a></td>
         <td><code>set_display ::= "{" (starred_list | comprehension) "}"</code> <br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/displays/set-display.yaml">{i: i *i for i in some_range}</a> </code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/set/set-2.yaml">{float, str, list}</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/set/set-1.yaml">{int_var1, int_var2...int_varN}</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-4.yaml"> {str_key: str_val, int_key: some_class_obj_val}</a></code>
+            <code><a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/set-displays/set-display-comprehension.yaml">{i *i for i in some_range}</a> </code><br>
         </td>
-        <td> 0 of 4</td>
+        <td> 0 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#dictionary-displays">6.2.7
                 dictionary display</a></td>
         <td><a
-                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-1.yaml"><code>{key1_str: val1_str, key2_int: val2_list}</code></a><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-2.yaml">{key:val}.get(key)</a></code>
-            <br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/dictionary/dict-3.yaml">{key:val}.__class__ check</a></code>
+                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/dictionary-displays/dict-display.yaml"><code>{key1_str: val1_str, key2_int: val2_list}</code></a><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/dictionary-displays/dict-display-comprehension.yaml">{i: i *i for i in some_range}</a> </code><br>
         </td>
-        <td> 0 of 3</td>
+        <td> 0 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8
