@@ -232,16 +232,16 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <a
                 href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assign/">other regular assignments</a>
         </td>
-        <td> 7 of 9</td>
+        <td> 6 of 8</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements">7.2.1
                 Augmented</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/augmented.yaml">+=, -=, *=, //=, <<=, %=, &#124;=, &=,
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assign/augmented.yaml">+=, -=, *=, //=, <<=, %=, &#124;=, &=,
 >>=,**=, ^=</a></code><br>
         </td>
-        <td> 0 of 0</td>
+        <td> 1 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements">7.2.2
