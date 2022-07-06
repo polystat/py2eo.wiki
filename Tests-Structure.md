@@ -124,9 +124,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#attribute-references">6.3.1
                 attribute reference</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/class/multiple-inheritance.yaml">class_obj_attribute_ref</a></code>
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/attribute-reference">tests</a>
         </td>
-        <td> 0 of 1 </td>
+        <td> 2 of 3 </td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#await-expression">6.4 await</a>
@@ -135,12 +135,26 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> - </td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10 complex
-                comparison</a></td>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.5 power operator</a></td>
         <td><a
-                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/comparison/comparison-1.yaml"><code>var1 &#62;= var2  <br> var1 &#60;= var2  <br> var1 == var2  <br> var1 &#60; var2   <br> var1 &#62; var2  <br> var1 &#60; var2  <br> var1 != var2  <br> var1 &#62; var2 > var3</code></a>
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/power-operator/arithmetics-integer.yaml">10 ** 2 == 100</a>
         </td>
-        <td> 0 of 1</td>
+        <td> 1 of 1</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.6 Unary arithmetics </a></td>
+        <td><a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/unary-operators">unary ~, -, +</a>
+        </td>
+        <td> 2 of 3</td>
+    </tr>
+    <tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10                comparisons</a></td>
+        <td><a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/comparisons">the tests</a>
+        </td>
+        <td> 2 of 7</td>
     </tr>
     <tr>
         <td>6.5-6.9, 6.11 arithmetics</td>
