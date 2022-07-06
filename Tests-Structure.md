@@ -135,25 +135,32 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> - </td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.5 power operator</a></td>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#the-power-operator">6.5 power operator</a></td>
         <td><a
                 href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/power-operator/arithmetics-integer.yaml">10 ** 2 == 100</a>
         </td>
         <td> 1 of 1</td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.6 Unary arithmetics </a></td>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#unary-arithmetic-and-bitwise-operation">6.6 Unary arithmetics </a></td>
         <td><a
                 href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/unary-operators">unary ~, -, +</a>
         </td>
         <td> 2 of 3</td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.7 Binary arithmetics operations</a></td>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#binary-arithmetic-operation">6.7 Binary arithmetics operations</a></td>
         <td><a
                 href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetics/arithmetics-integer.yaml"> **, *, //, %, +, -, <<, >>, &, |, ^</a>
         </td>
         <td> 1 of 1</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#shifting-operations">6.8 Shifting operations</a></td>
+        <td><a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/shifting-operators"> <<, >></a>
+        </td>
+        <td> 2 of 2</td>
     </tr>
     <tr>
     <tr>
