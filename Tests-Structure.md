@@ -247,9 +247,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#annotated-assignment-statements">7.2.2
                 Annotated</a></td>
         <td>
-            <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-3.yaml">annotated list items</a></code><br>
-            <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-1.yaml">annotated class field</a></code><br>
-            <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/annotated-assignment/annotated-2.yaml">annotated dictionary field</a></code><br>
+            <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/annotated-assignment/annotated-3.yaml">annotated list items</a></code><br>
+            <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/annotated-assignment/annotated-1.yaml">annotated class field</a></code><br>
+            <code><a href = "https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/annotated-assignment/annotated-2.yaml">annotated dictionary field</a></code><br>
         </td>
         <td> 0 of 3</td>
     </tr>
