@@ -217,9 +217,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements">7.1
                 Expression statements</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expression-statement/expression-statement-1.yaml">var:var_data_type=val if (cond) var = val_new1 else var = val_new2</a></code>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/expression-statement/expression-statement-1.yaml">var:var_data_type=val if (cond) var = val_new1 else var = val_new2</a></code>
             <br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expression-statement/expression-statement-2.yaml">var_1 = val <br> var_2 = val <br> var_3 = var_1 + var_2</a></code>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/expression-statement/expression-statement-2.yaml">var_1 = val <br> var_2 = val <br> var_3 = var_1 + var_2</a></code>
         </td>
         <td> 0 of 2</td>
     </tr>
@@ -227,12 +227,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#assignment-statements">7.2
                 Assign</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assignment-list/assigment-list-1.yaml"> var1 = var2 = var3 = val</a></code>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assignment-list/assigment-list-1.yaml"> var1 = var2 = var3 = val</a></code>
             <br>
             <a
-                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assign/assign-3.yaml"><code>var1 = val <br> var2 = val</code></a>
+                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assign/">other regular assignments</a>
         </td>
-        <td> 1 of 2</td>
+        <td> 7 of 9</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#augmented-assignment-statements">7.2.1
