@@ -280,11 +280,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-return-statement">7.6
                 return</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-1.yaml">return bool 1</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-3.yaml">return bool 2</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/return/return-2.yaml">return int</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/return/return-1.yaml">return bool 1</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/return/return-3.yaml">return bool 2</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/return/return-2.yaml">return int</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/return/return-4.yaml">return after return</a></code><br>
         </td>
-        <td> 1 of 3</td>
+        <td> 4 of 4</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-yield-statement">7.7
