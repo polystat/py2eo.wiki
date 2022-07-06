@@ -257,10 +257,10 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-assert-statement">7.3
                 Assert</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-1.yaml">assert in def call with condition</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-2.yaml">assert in def call with list action</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-3.yaml">conditional assert</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/assert/assert-4.yaml">assert with message</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assert/assert-1.yaml">assert in def call with condition</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assert/assert-2.yaml">assert in def call with list action</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assert/assert-3.yaml">conditional assert</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assert/assert-4.yaml">assert with message</a></code><br>
         </td>
         <td> 0 of 4</td>
     </tr>
