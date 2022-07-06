@@ -14,47 +14,64 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td>
             <ol>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-1.yaml">int
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-1.yaml">int
                         + float</a></li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-2.yaml">int
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-2.yaml">int
                         - float</a></li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-3.yaml">int
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-3.yaml">int
                         *float</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-4.yaml">int
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-4.yaml">int
                         / float</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-5.yaml">int
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-5.yaml">int
                         * float - int</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-16.yaml">int
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-6.yaml">int
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-7.yaml">int
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-8.yaml">float
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-9.yaml">int
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-10.yaml">int
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-11.yaml">float * complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-12.yaml">float / complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-13.yaml">float ** complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-14.yaml">float * complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-15.yaml">int
+                        - complex</li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-16.yaml">int
                         + complex</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-6.yaml">int
-                        - complex</li>
-                <li><a href="">int *complex</li>
-                <li><a href="">int / complex</li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-20.yaml">int
-                        ** complex</li>
-                <li><a href="">float + complex</li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-11.yaml">float
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-17.yaml">int
                         * complex</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-12.yaml">float
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-18.yaml">int
                         / complex</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-8.yaml">float
-                        - complex</li>
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-19.yaml">int
+                        ** complex</li>
                 <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/arithmetic-conversion/conversion-13.yaml">float
+                        href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetic-conversions/conversion-20.yaml">int
                         ** complex</li>
             </ol>
         </td>
-        <td> 0 of 15 </td>
+        <td> 15 of 20 </td>
     </tr>
     <tr>
         <td>
