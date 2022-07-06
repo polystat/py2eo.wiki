@@ -149,6 +149,13 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td> 2 of 3</td>
     </tr>
     <tr>
+        <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.7 Binary arithmetics operations</a></td>
+        <td><a
+                href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/arithmetics/arithmetics-integer.yaml"> **, *, //, %, +, -, <<, >>, &, |, ^</a>
+        </td>
+        <td> 1 of 1</td>
+    </tr>
+    <tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#comparisons">6.10                comparisons</a></td>
         <td><a
