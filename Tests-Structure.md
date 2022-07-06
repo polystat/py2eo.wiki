@@ -205,11 +205,11 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <a href="https://docs.python.org/3.8/reference/expressions.html#lambda">6.14 lambdas</a>
         </td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda1.yaml">f = lambda x: some_X_action <br> f(5) == 50</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda2.yaml">list_var2 = list(filter(lambda x: (condition) , list_var1))</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/lambda/lambda3.yaml">list_var2 = list(map(lambda x: action, list_var1))</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/lambda/lambda1.yaml">f = lambda x: some_X_action <br> f(5) == 50</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/lambda/lambda2.yaml">list_var2 = list(filter(lambda x: (condition) , list_var1))</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/lambda/lambda3.yaml">list_var2 = list(map(lambda x: action, list_var1))</a></code><br>
         </td>
-        <td> 0 of 3</td>
+        <td> 2 of 4</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#expression-statements">7.1
