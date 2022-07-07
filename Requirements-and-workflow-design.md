@@ -1,11 +1,11 @@
-### Requirements:
+### Requirements
 - The jar executable should take the path of the python input file as a command line argument, and optionally take the path of the output file
 - If the Python input file has valid Python 3.9 syntax, translate it to eolang and write the result to the output file provided, or place the result near the input file if no output files were provided
 - If the input python does not have valid Python 3.9 syntax, inform the user
 - The repository should provide a set of tests which can be transpiled to the executable eolang code
 - The repository should provide tools for transpiling some big python project, indicate that no exceptions were thrown from the transpiler and the resulting eolang files are syntactically correct
 
-### Workflow:
+### Workflow
 * The main function parses the command line arguments and (if an existing input file was provided) reads the file
 * The parser module uses the ANTLR parser to build an abstract syntax tree and then maps its tree to our own internal representation (also based on AST)
 * The SimplePass module applies several python-to-python passes to eliminate some constructions which are not supported in eolang. These include:
