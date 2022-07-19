@@ -307,10 +307,11 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-raise-statement">7.8
                 raise</a></td>
         <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-0.yaml">try-catch raise</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/exceptions/exceptions-1.yaml">try-catch raise_2</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-0.yaml">try raise</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-1.yaml">try except raise</a></code><br>
+<code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-finally-3.yaml">try except raise finally</a></code><br>
         </td>
-        <td> 2 of 2</td>
+        <td> 2 of 3</td>
     </tr>
     <tr>
         <td>
