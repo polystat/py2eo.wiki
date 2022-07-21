@@ -186,7 +186,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <td><a
                 href="https://github.com/polystat/py2eo/blob/0.0.14/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/comparisons">the tests</a>
         </td>
-        <td> 2 of 7</td>
+        <td> 3 of 7</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#boolean-operations">6.11 Boolean operations</a></td>
