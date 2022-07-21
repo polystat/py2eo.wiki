@@ -277,8 +277,8 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement">7.4
                 Pass</a></td>
-        <td>NOT NEED TO TEST</td>
-        <td> -</td>
+        <td><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/pass/pass-1.yaml">simple pass</a></code><br></td>
+        <td> 1 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-del-statement">7.5 del</a>
@@ -415,7 +415,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td> 7 of 10</td>
+        <td> 8 of 18</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11
@@ -452,7 +452,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/if/if-10.yaml">if condition else action</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/if/if-6.yaml">if (condition): action else: action</a></code><br>
         </td>
-        <td> 10 of 10</td>
+        <td> 13 of 10</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-while-statement">8.2
@@ -509,7 +509,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td> 13 of 15</td>
+        <td> 13 of 24</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 For</a>
@@ -562,7 +562,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td> 5 of 14</td>
+        <td> 15 of 43</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement" name="the-try-statement">8.4 try</a>
