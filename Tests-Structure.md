@@ -71,7 +71,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         ** complex</li>
             </ol>
         </td>
-        <td> 15 of 20 </td>
+        <td> 18 of 20 </td>
     </tr>
     <tr>
         <td>
@@ -374,7 +374,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         </td>
-        <td> 12 of 18</td>
+        <td> 13 of 20</td>
     </tr>
     <tr>
         <td>
@@ -573,7 +573,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-else-2.yaml">try: some_statement except: handle -> else: handle_else</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-finally-3.yaml">exceptions-finally</a></code><br>
         </td>
-        <td> 4 of 6</td>
+        <td> 5 of 6</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-with-statement">8.5
