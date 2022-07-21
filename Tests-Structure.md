@@ -440,9 +440,9 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 nonlocal</a></td>
         <td><code>nonlocal_stmt ::= "nonlocal" identifier ("," identifier)*</code><br>
             <a
-                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/nonlocal/nonlocal.yaml">nonlocal</a>
+                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/nonlocal/nonlocal.yaml">nonlocal</a>
         </td>
-        <td> 0 of 2</td>
+        <td> 0 of 1</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-if-statement" name="the-if-statement">8.1 if</a>
