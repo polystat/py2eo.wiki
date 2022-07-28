@@ -8,6 +8,34 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         <th>Passed</th>
     </tr>
     <tr>
+        <td>
+            <a href="https://docs.python.org/3/reference/lexical_analysis.html#literals">2.4. Literals</a>
+        </td>
+        <td>checked by tests for 2.4.1, 2.4.5, 2.4.6</td>
+        <td> - </td>
+    </tr>
+     <tr>
+        <td><a href="https://docs.python.org/3/reference/lexical_analysis.html#string-and-bytes-literals">2.4.1. String and Bytes literals</a></td>
+        <td>
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/literals/string_literal.yaml">String literals test</a>
+        </td>
+        <td> 1 of 1 </td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/lexical_analysis.html#integer-literals">2.4.6. Floating point literals</a></td>
+        <td>
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/literals/int_literal.yaml">Integer literals test</a>
+        </td>
+        <td> 1 of 1 </td>
+    </tr>
+     <tr>
+        <td><a href="https://docs.python.org/3/reference/lexical_analysis.html#floating-point-literals">2.4.5. Integer literals</a></td>
+        <td>
+            <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/literals/float_literal.yaml">Integer literals test</a>
+        </td>
+        <td> 1 of 1 </td>
+    </tr>
+    <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#arithmetic-conversions">6.1
                 arithmetic
                 conversion</a></td>
@@ -75,6 +103,25 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td>
+            <a href="https://docs.python.org/3/reference/expressions.html#evaluation-order">6.16. Evaluation order</a>
+        </td>
+        <td>
+        <ol>
+        <li>
+        <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/evaluation-order/eval_doc.yaml">evaluation from readme</a>
+        </li>
+        <li>
+        <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/evaluation-order/evaluation-order-plus.yaml">evaluation order plus </a>
+        </li>
+        <li>
+        <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/evaluation-order/operator_doc.yaml">operator test</a>
+        </li>
+        </ol>
+        </td>
+        <td> 3 of 3 </td>
+    </tr>
+    <tr>
+        <td>
             <a href="https://docs.python.org/3.8/reference/expressions.html#displays-for-lists-sets-and-dictionaries">6.2.4
                 displays</a>
         </td>
@@ -120,7 +167,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#generator-expressions">6.2.8
-                generator expressions</a></td>
+                Generator expressions</a></td>
         <td>
             <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/generator-expressions">the tests</a>
         </td>
@@ -145,6 +192,22 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         </td>
         <td>NOT SUPPORTED</td>
         <td> - </td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/expressions.html#parenthesized-forms">6.2.3. Parenthesized forms</a></td>
+        <td>
+        <ol>
+        <li>
+        <a
+                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/parenthesized-forms/parenthesized-expression-1.yaml">parenthezied test 1</a>
+        </li>
+        <li>
+        <a
+                href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/expressions/parenthesized-forms/parenthesized-expression-2.yaml">parenthezied test 2</a>
+        </li>
+        </ol>
+        </td>
+        <td> 2 of 2</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#the-power-operator">6.5 power operator</a></td>
@@ -378,19 +441,10 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td>
-            <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 continue</a>
+            <a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-continue-statement"> 7.10 Continue</a>
         </td>
         <td>
             <ol>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break1.yaml">break-continue
-                        with while break loop 2</a></li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break2.yaml">break-continue
-                        with while break loop 3</a></li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break3.yaml">break-continue
-                        with while break loop 4 </a></li>
                 <li>
                     <a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/continue/nested_while_continue.yaml">nested_while_continue</a>
@@ -419,7 +473,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-import-statement">7.11
-                import</a></td>
+                Import</a></td>
         <td>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/import/import-1.yaml">import own python module </a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/import/import-2.yaml">import math python module </a></code><br>
@@ -464,6 +518,110 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/trivial.yaml">trivial</a>
                 </li>
                 <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/else_while.yaml">else with while</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/while-1.yaml">simple while test 1</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/while-2.yaml">simple while test 2</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/while-3.yaml">simple while test 3</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/while-4.yaml">simple while test 4</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/while/while_doc.yaml">while from the readme</a>
+                </li>
+            </ol>
+        </td>
+        <td> 13 of 7</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 For</a>
+        </td>
+        <td>
+            <ol>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/for/for_test1.yaml">for
+                        i in range: sum += i</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/for/for_doc_1.yaml">for from readme</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/for/for_else.yaml">for with list appending</a>
+                </li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/for/my_range_for.yaml">for in range</a>
+                </li>
+            </ol>
+        </td>
+        <td> 5 of 5</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement" name="the-try-statement">8.4 Try</a>
+        </td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-1.yaml">some_statement except ExceptionType: handling_exception except: general_exception</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-0.yaml">try: some_statement raise: handle</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-else-2.yaml">try: some_statement except: handle -> else: handle_else</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-finally-3.yaml">exceptions-finally</a></code><br>
+        </td>
+        <td> 5 of 6</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-with-statement">8.5
+                With</a></td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/with/with-1.yaml">with some class as </a></code><br>
+        </td>
+        <td> 0 of 1</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions">8.6
+                Function definition</a></td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-3.yaml">simple decorator</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-4.yaml">one function call from another</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-5.yaml">def in def</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-1.yaml">def in def</a></code><br>
+        </td>
+        <td> 2 of 11</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions">8.7 Class
+                definition</a></td>
+        <td>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/inheritance-test.yaml">inheritance-test</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/multiple-inheritance.yaml">multiple-inheritance</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/simplest-class.yaml">simple-class</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/simplest-derived-class.yaml">simplest-derived-class</a></code><br>
+            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/virtual-method-call.yaml">virtual-method-call</a></code><br>
+        </td>
+        <td> 6 of 8</td>
+    </tr>
+    <tr>
+        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#coroutines">8.8
+                coroutines</a></td>
+        <td>NOT SUPPORTED</td>
+        <td> - </td>
+    </tr>
+    <tr>
+        <td>Additional loop tests</td>
+        <td>
+        <ol>
+        <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/for_try_else_continue_break.yaml">for_try_else_continue_break</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/for_try_else_finally.yaml">for_try_else_finally</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/nested_for_break_continue.yaml">nested_for_break_continue</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/nested_for_break_continue_else.yaml">nested_for_break_continue_else</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/nested_while_break_continue.yaml">nested_while_break_continue</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/while_break_continue1.yaml">while_break_continue_1</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/while_break_continue2.yaml">while_break_continue_2</a></code></li>
+            <li><code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break-continue/while_try_else_continue_break.yaml">while_try_else_continue_break</a></code></li>
+            <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break1.yaml">break-continue
                         with while break loop 2</a></li>
                 <li><a
@@ -507,110 +665,50 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 <li><a
                         href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_except.yaml">while_except</a>
                 </li>
-            </ol>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break1.yaml">break-continue
+                        with while break loop 2</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break2.yaml">break-continue
+                        with while break loop 3</a></li>
+                <li><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/while_break3.yaml">break-continue
+                        with while break loop 4 </a></li>
+        </ol>
         </td>
-        <td> 13 of 24</td>
+        <td> 4 of 22</td>
     </tr>
     <tr>
-        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-for-statement">8.3 For</a>
+        <td>Print functionality
+        </td>
+        <td><a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/library/print/print-string.yaml">print functionality test</a></td>
+        <td> 1 of 1</td>
+    </tr>
+    <tr>
+        <td>Parser tests
         </td>
         <td>
-            <ol>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/for/for_test1.yaml">for
-                        i in range: sum += i</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/nested_for_break1.yaml">nested_for_break_1</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/nested_for_break2.yaml">nested_for_break_2</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/nested_for_break3.yaml">nested_for_break_3</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/continue/for_break_continue_nested.yaml">nested_for_continue</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/continue/for_try_else_continue1.yaml">for_try_else_continue1</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/continue/for_try_else_continue2.yaml">for_try_else_continue2</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/for_try_break_else_finally.yaml">for_try_break_else_finally</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/for_try_break.yaml">for_try_break</a>
-                </li>
-                <li>
-                    <a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/for_break.yaml">for_break</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/for_try_else_break.yaml">for_try_else_break</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/break/for_break_else.yaml">for_break_else</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/continue/for_else_continue.yaml">for_else_continue</a>
-                </li>
-                <li><a
-                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/continue/for_try_continue_else_finally.yaml">for_try_continue_else_finally</a>
-                </li>
-            </ol>
+        <ol>
+        <li>
+        <a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/parser/comments.yaml">comments parsing</a>
+        </li>
+        <li>
+        <a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/parser/explicit-line-joining.yaml">explicit-line-joining</a>
+        </li>
+        <li>
+        <a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/parser/indentation.yaml">indentation</a>
+        </li>
+        <li>
+        <a
+                        href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/parser/whitespaces.yaml">whitespaces</a>
+        </li>
+        </ol>
         </td>
-        <td> 15 of 43</td>
-    </tr>
-    <tr>
-        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-try-statement" name="the-try-statement">8.4 try</a>
-        </td>
-        <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-1.yaml"> some_statement except ExceptionType: handling_exception except: general_exception</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-0.yaml">try: some_statement raise: handle</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-else-2.yaml">try: some_statement except: handle -> else: handle_else</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/try/exceptions-finally-3.yaml">exceptions-finally</a></code><br>
-        </td>
-        <td> 5 of 6</td>
-    </tr>
-    <tr>
-        <td><a href="https://docs.python.org/3/reference/compound_stmts.html#the-with-statement">8.5
-                with</a></td>
-        <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/with/with-1.yaml">with some class as </a></code><br>
-        </td>
-        <td> 0 of 1</td>
-    </tr>
-    <tr>
-        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#function-definitions">8.6
-                function def</a></td>
-        <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-3.yaml">simple decorator</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-4.yaml">one function call from another</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-5.yaml">def in def</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/function-def/def-1.yaml">def in def</a></code><br>
-        </td>
-        <td> 2 of 11</td>
-    </tr>
-    <tr>
-        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#class-definitions">8.7 class
-                def</a></td>
-        <td>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/inheritance-test.yaml">inheritance-test</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/multiple-inheritance.yaml">multiple-inheritance</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/simplest-class.yaml">simple-class</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/simplest-derived-class.yaml">simplest-derived-class</a></code><br>
-            <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/compound-statements/class/virtual-method-call.yaml">virtual-method-call</a></code><br>
-        </td>
-        <td> 6 of 8</td>
-    </tr>
-    <tr>
-        <td><a href="https://docs.python.org/3.8/reference/compound_stmts.html#coroutines">8.8
-                coroutines</a></td>
-        <td>NOT SUPPORTED</td>
-        <td> - </td>
+        <td> 3 of 4</td>
     </tr>
     <tr>
         <td>standard library</td>
@@ -643,6 +741,12 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                 </li>
             </ol>
         <td> 5 of 5 </td>
+    </tr>
+    <tr>
+        <td>Overall tests pass results</td>
+        <td>
+        </td>
+        <td>  61.057693% (127 of 208) </td>
     </tr>
 </table>
 
