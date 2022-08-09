@@ -99,7 +99,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
                         ** complex</li>
             </ol>
         </td>
-        <td> 18 of 20 </td>
+        <td> 20 of 20 </td>
     </tr>
     <tr>
         <td>
@@ -142,7 +142,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
 <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/library/list/list-5.yaml"> list dynamic filling 1</a><br>
 <a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/library/list/list-4.yaml"> list dynamic filling 2</a><br>
         </td>
-        <td> 4 of 9</td>
+        <td> 5 of 9</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/expressions.html#set-displays">6.2.6 set
@@ -335,7 +335,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assert/assert-3.yaml">conditional assert</a></code><br>
             <code><a href="https://github.com/polystat/py2eo/blob/master/transpiler/src/test/resources/org/polystat/py2eo/transpiler/simple-tests/simple-statements/assert/assert-4.yaml">assert with message</a></code><br>
         </td>
-        <td> 0 of 4</td>
+        <td> 4 of 4</td>
     </tr>
     <tr>
         <td><a href="https://docs.python.org/3.8/reference/simple_stmts.html#the-pass-statement">7.4
@@ -708,7 +708,7 @@ Constructs are listed according to [the reference manual for python 3.8.1](https
         </li>
         </ol>
         </td>
-        <td> 3 of 4</td>
+        <td> 4 of 4</td>
     </tr>
     <tr>
         <td>standard library</td>
